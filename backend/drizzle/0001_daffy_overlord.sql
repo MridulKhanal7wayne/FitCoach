@@ -1,0 +1,1 @@
+ALTER TABLE "workouts" ADD COLUMN "pace" numeric(8, 2);

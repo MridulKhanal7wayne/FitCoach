@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:18
+    container_name: fitcoach-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: fitcoach123
+      POSTGRES_DB: fitcoach
+    ports:
+      - "5434:5432"
+    volumes:
+      - fitcoach_data:/var/lib/postgresql
+
+volumes:
+  fitcoach_data:
