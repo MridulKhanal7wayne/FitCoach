@@ -7,7 +7,8 @@
     "dev": "nodemon src/server.js",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "db:studio": "drizzle-kit studio"
+    "db:studio": "drizzle-kit studio",
+    "start": "node src/server.js"
   },
   "keywords": [],
   "author": "",
